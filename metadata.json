@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Switch",
+  "description": "Clean-room Nintendo Switch ARM64 emulator and hardware abstraction suite for Android",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
